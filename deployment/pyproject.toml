@@ -1,0 +1,24 @@
+[project]
+name = "rul-onnx-export"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch==2.11.0+cpu",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "scikit-learn==1.10.0",
+    "onnx==1.20.1",
+    "onnxruntime==1.23.2",
+]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]
+
+[[tool.uv.index]]
+name = "torch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = {index = "torch-cpu"}

@@ -1,0 +1,8 @@
+[search]
+learning_rates = [0.0003, 0.001, 0.003]
+batch_sizes = [64, 128]
+random_seed = 2026
+random_trials = 6
+
+[final_evaluation]
+seeds = [34, 83, 137]

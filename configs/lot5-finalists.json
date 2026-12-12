@@ -1,0 +1,129 @@
+{
+  "dataset": "FD001",
+  "selection_data": "Lot 2 training-engine validation cutoffs",
+  "selection_metric": "pooled out-of-fold RMSE",
+  "tie_breaker": "cumulative fold time",
+  "final_training_partition": "all 100 official training engines",
+  "epochs": 10,
+  "final_seeds": [
+    34,
+    83,
+    137
+  ],
+  "preprocessing": {
+    "parameters": {
+      "window": 30,
+      "stride": 1,
+      "cap": 125,
+      "folds": 3,
+      "seed": 42,
+      "sensors": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        20,
+        21
+      ]
+    },
+    "preparation": "configs/fd001.toml",
+    "folds_sha256": "b4a999737cc1bb1305efaa02e0ab8a7d13e4c8774cd8bfe87a2f35d28fb15f5e",
+    "cutoffs_sha256": "8f1dff2ae937360b0025ad375dd113b6980818536ab98a5dabd0f38bd61a614f",
+    "historical_windows": 5,
+    "near_failure_cycles": 30
+  },
+  "preparation_sha256": "13b93dc9721f307f05a18f8ffb263ed773686d22d2e943070d2fcb12ea098f31",
+  "prediction_postprocessing": "retain signed predictions for all rules",
+  "evaluation_target": "physical terminal RUL in cycles",
+  "training_sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+  "validation_trial_manifest_sha256": "9561acbcf7875822ead958e3f9836113fe4a5ec6334a57314b5370e1b5533ba4",
+  "validation_summary_sha256": "cafaae853f73809ba933338d79d574c3073de5e9b03c956adea032c86277c6e9",
+  "validation_aggregation_sha256": "cecc7d1206e2bc6d56267280aef18ef7e4c0f40b836f60878c83f9919c43d771",
+  "winners_by_search": {
+    "grid": "grid-05",
+    "random": "random-06"
+  },
+  "preferred_tuned_trial": "grid-05",
+  "selected_alternative_rule_on_baseline_weights": "mean5",
+  "target_sensitivity_policy": "reported on validation as a sensitivity analysis",
+  "models": [
+    {
+      "id": "baseline",
+      "training": {
+        "batch_size": 128,
+        "epochs": 10,
+        "learning_rate": 0.001,
+        "decay_after": 5,
+        "late_learning_rate": 0.0001,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      },
+      "roles": [
+        "reference"
+      ],
+      "rules": [
+        "last",
+        "mean5"
+      ],
+      "validation_rmse_last": 32.857252771503454
+    },
+    {
+      "id": "grid-05",
+      "training": {
+        "batch_size": 64,
+        "epochs": 10,
+        "learning_rate": 0.003,
+        "decay_after": 5,
+        "late_learning_rate": 0.00030000000000000003,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      },
+      "roles": [
+        "grid"
+      ],
+      "rules": [
+        "last"
+      ],
+      "validation_rmse_last": 31.47618673114873
+    },
+    {
+      "id": "random-06",
+      "training": {
+        "batch_size": 128,
+        "epochs": 10,
+        "learning_rate": 0.0018519936811564335,
+        "decay_after": 5,
+        "late_learning_rate": 0.00018519936811564334,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      },
+      "roles": [
+        "random"
+      ],
+      "rules": [
+        "last"
+      ],
+      "validation_rmse_last": 31.848778214687623
+    }
+  ]
+}

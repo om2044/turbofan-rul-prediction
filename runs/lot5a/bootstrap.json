@@ -1,0 +1,15 @@
+{
+  "statistic": "mean of the per-seed RMSE differences (Grid 05 minus baseline, last window)",
+  "unit": "cycles",
+  "draws": 10000,
+  "seed": 2026,
+  "engines": 100,
+  "training_seeds": [
+    34,
+    83,
+    137
+  ],
+  "observed_delta": -0.43586099957173197,
+  "percentile_ci95_low": -1.1655613406640972,
+  "percentile_ci95_high": 0.24981981349918794
+}

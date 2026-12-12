@@ -1,0 +1,12 @@
+Rights and notices
+
+The project contributors retain their rights in their original code, trained weights,
+figures and illustrations. No additional open source license has been selected for
+these contributions. The following third-party terms continue to apply.
+
+Sahoo's reference implementation: MIT, Copyright (c) 2022 Biswajit Sahoo.
+The complete notice is in external/rul_codes_open/LICENSE.md.
+
+NASA C-MAPSS FD001: the NASA catalog specifies no redistribution license.
+Obtain the original data from NASA. Dataset and software citations are listed in
+docs/references.bib. Dependencies keep their respective licenses.

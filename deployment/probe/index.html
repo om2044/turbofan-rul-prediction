@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vérification ONNX · RUL</title>
+<style>
+  body { font: 1rem/1.5 system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; color: #123047; }
+  h1 { line-height: 1.2; }
+  label, p { display: block; margin: 1rem 0; }
+  input, select, button { font: inherit; max-width: 100%; }
+  button { padding: .4rem .7rem; margin: .2rem 0; }
+  output { display: block; font-weight: 600; margin-top: 1rem; }
+</style>
+<main>
+  <h1>Vérification de l’inférence RUL</h1>
+  <p>Le modèle estime une durée restante en cycles à partir des 30 derniers cycles. Le CSV est lu localement par le navigateur.</p>
+  <label for="model">Modèle
+    <select id="model">
+      <option value="baseline">Baseline</option>
+      <option value="grid-05">Grid 05</option>
+      <option value="random-06">Random 06</option>
+    </select>
+  </label>
+  <label for="csv">Trajectoire CSV d’un moteur
+    <input id="csv" type="file" accept=".csv,text/csv">
+  </label>
+  <button type="button" id="run" disabled>Analyser le CSV local</button>
+  <button type="button" id="example" disabled>Tester l’exemple synthétique</button>
+  <p><a href="./models/exemple-synthetique.csv" download>Télécharger le CSV synthétique</a></p>
+  <output id="status" aria-live="polite">Chargement du manifeste…</output>
+</main>
+<script type="module" src="./main.js"></script>
+</html>

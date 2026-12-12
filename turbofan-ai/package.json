@@ -1,0 +1,32 @@
+{
+  "name": "turbofan-ai",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "prepare": "node scripts/assets.mjs",
+    "dev": "vite --configLoader native",
+    "build": "node scripts/assets.mjs && tsc --noEmit && vite build --configLoader native && node scripts/audit-build.mjs",
+    "preview": "vite preview --configLoader native",
+    "test": "node --test tests/data.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "lucide-react": "0.562.0",
+    "onnxruntime-web": "1.23.2",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "recharts": "3.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.18",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "playwright-core": "1.58.2",
+    "tailwindcss": "4.1.18",
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  }
+}

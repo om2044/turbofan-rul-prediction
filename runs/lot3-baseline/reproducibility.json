@@ -1,0 +1,9 @@
+{
+  "byte_identical_prediction_files": {
+    "oof-predictions.csv": "c919702ebf04617cc52d78ce3d11ed16b4c408e680ef53ac3b1c04368fc157b0",
+    "fold-1-windows.csv": "78c79bca1971b5a4211f542c674d4de2b47c1ed25e7905f42a4fdf529f3b2577",
+    "fold-2-windows.csv": "01f0a6e2dba4522321952323072cd62d923ad8d57bcf8fd0a41b46ff41692bfa",
+    "fold-3-windows.csv": "14b3ed5eca6bb94e9bae301534d40ca9ddb67d2cdb2e80775479d02b68ecc11a"
+  },
+  "scope": "same hardware, versions, folds and seeds"
+}

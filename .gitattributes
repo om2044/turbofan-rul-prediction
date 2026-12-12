@@ -1,0 +1,2 @@
+# Preserve exact bytes of frozen manifests, prediction fingerprints and weights on checkout.
+* -text

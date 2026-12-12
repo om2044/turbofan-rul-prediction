@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "finalist_sha256": "7274cef9eda784a4181f09d5afd77f1a942f303ceabf8af18f01e1829585189c",
+  "training_sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+  "training_engines": 100,
+  "training_rows": 20631,
+  "out_of_fold_engines": 100,
+  "verified_trials": 13,
+  "winners": {
+    "grid": "grid-05",
+    "random": "random-06"
+  },
+  "folds_sha256": "b4a999737cc1bb1305efaa02e0ab8a7d13e4c8774cd8bfe87a2f35d28fb15f5e",
+  "cutoffs_sha256": "8f1dff2ae937360b0025ad375dd113b6980818536ab98a5dabd0f38bd61a614f",
+  "test_files_read_by_this_audit": []
+}

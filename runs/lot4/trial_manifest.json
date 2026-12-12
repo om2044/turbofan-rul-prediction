@@ -1,0 +1,268 @@
+{
+  "settings": {
+    "search": {
+      "learning_rates": [
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "batch_sizes": [
+        64,
+        128
+      ],
+      "random_seed": 2026,
+      "random_trials": 6
+    },
+    "final_evaluation": {
+      "seeds": [
+        34,
+        83,
+        137
+      ]
+    }
+  },
+  "protocol": {
+    "preparation": "configs/fd001.toml",
+    "folds_sha256": "b4a999737cc1bb1305efaa02e0ab8a7d13e4c8774cd8bfe87a2f35d28fb15f5e",
+    "cutoffs_sha256": "8f1dff2ae937360b0025ad375dd113b6980818536ab98a5dabd0f38bd61a614f",
+    "historical_windows": 5,
+    "near_failure_cycles": 30
+  },
+  "trials": [
+    {
+      "id": "grid-01",
+      "method": "grid",
+      "training": {
+        "batch_size": 64,
+        "epochs": 10,
+        "learning_rate": 0.0003,
+        "decay_after": 5,
+        "late_learning_rate": 2.9999999999999997e-05,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "grid-02",
+      "method": "grid",
+      "training": {
+        "batch_size": 128,
+        "epochs": 10,
+        "learning_rate": 0.0003,
+        "decay_after": 5,
+        "late_learning_rate": 2.9999999999999997e-05,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "grid-03",
+      "method": "grid",
+      "training": {
+        "batch_size": 64,
+        "epochs": 10,
+        "learning_rate": 0.001,
+        "decay_after": 5,
+        "late_learning_rate": 0.0001,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "grid-04",
+      "method": "grid",
+      "training": {
+        "batch_size": 128,
+        "epochs": 10,
+        "learning_rate": 0.001,
+        "decay_after": 5,
+        "late_learning_rate": 0.0001,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "grid-05",
+      "method": "grid",
+      "training": {
+        "batch_size": 64,
+        "epochs": 10,
+        "learning_rate": 0.003,
+        "decay_after": 5,
+        "late_learning_rate": 0.00030000000000000003,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "grid-06",
+      "method": "grid",
+      "training": {
+        "batch_size": 128,
+        "epochs": 10,
+        "learning_rate": 0.003,
+        "decay_after": 5,
+        "late_learning_rate": 0.00030000000000000003,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "random-01",
+      "method": "random",
+      "training": {
+        "batch_size": 128,
+        "epochs": 10,
+        "learning_rate": 0.00045295605377501495,
+        "decay_after": 5,
+        "late_learning_rate": 4.52956053775015e-05,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "random-02",
+      "method": "random",
+      "training": {
+        "batch_size": 128,
+        "epochs": 10,
+        "learning_rate": 0.001309285687607777,
+        "decay_after": 5,
+        "late_learning_rate": 0.0001309285687607777,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "random-03",
+      "method": "random",
+      "training": {
+        "batch_size": 128,
+        "epochs": 10,
+        "learning_rate": 0.000879811543616326,
+        "decay_after": 5,
+        "late_learning_rate": 8.79811543616326e-05,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "random-04",
+      "method": "random",
+      "training": {
+        "batch_size": 64,
+        "epochs": 10,
+        "learning_rate": 0.0007040796333547112,
+        "decay_after": 5,
+        "late_learning_rate": 7.040796333547112e-05,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "random-05",
+      "method": "random",
+      "training": {
+        "batch_size": 128,
+        "epochs": 10,
+        "learning_rate": 0.0006792639856137012,
+        "decay_after": 5,
+        "late_learning_rate": 6.792639856137012e-05,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "random-06",
+      "method": "random",
+      "training": {
+        "batch_size": 128,
+        "epochs": 10,
+        "learning_rate": 0.0018519936811564335,
+        "decay_after": 5,
+        "late_learning_rate": 0.00018519936811564334,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ]
+      }
+    },
+    {
+      "id": "uncapped",
+      "method": "cap_sensitivity",
+      "training": {
+        "batch_size": 128,
+        "epochs": 10,
+        "learning_rate": 0.001,
+        "decay_after": 5,
+        "late_learning_rate": 0.0001,
+        "adam_epsilon": 1e-07,
+        "fold_seeds": [
+          34,
+          83,
+          137
+        ],
+        "target": "rul_physical"
+      }
+    }
+  ],
+  "training_sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+  "preparation_sha256": "13b93dc9721f307f05a18f8ffb263ed773686d22d2e943070d2fcb12ea098f31",
+  "baseline_oof_sha256": "c919702ebf04617cc52d78ce3d11ed16b4c408e680ef53ac3b1c04368fc157b0",
+  "versions": {
+    "python": "3.12.16",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.10.0",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  }
+}

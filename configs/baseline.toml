@@ -1,0 +1,15 @@
+[training]
+batch_size = 128
+epochs = 10
+learning_rate = 0.001
+decay_after = 5
+late_learning_rate = 0.0001
+adam_epsilon = 0.0000001
+fold_seeds = [34, 83, 137]
+
+[protocol]
+preparation = "configs/fd001.toml"
+folds_sha256 = "b4a999737cc1bb1305efaa02e0ab8a7d13e4c8774cd8bfe87a2f35d28fb15f5e"
+cutoffs_sha256 = "8f1dff2ae937360b0025ad375dd113b6980818536ab98a5dabd0f38bd61a614f"
+historical_windows = 5
+near_failure_cycles = 30
